@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Inferior Towing | mehul.media</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500&amp;family=Noto+Serif:ital,wght@0,400;1,400&amp;display=swap" rel="stylesheet"/>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0e0e10; color: #e6e4ec; font-family: Inter, sans-serif; }
+  .film-grain {
+    position: fixed; inset: 0; pointer-events: none; z-index: 9999; opacity: 0.03;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  nav { display: flex; justify-content: space-between; align-items: center; padding: 32px 48px; border-bottom: 1px solid rgba(244,244,245,0.1); }
+  .brand { font-weight: 300; letter-spacing: 0.4em; text-transform: uppercase; font-size: 20px; color: #f4f4f5; text-decoration: none; }
+  .back { font-size: 10px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; color: #a1a1aa; text-decoration: none; }
+  .back:hover { color: #f4f4f5; }
+  main { max-width: 1040px; margin: 0 auto; padding: 96px 24px 128px; }
+  .label { font-size: 10px; letter-spacing: 0.4em; text-transform: uppercase; color: #75757b; }
+  h1 { font-weight: 300; font-size: clamp(36px, 6vw, 56px); letter-spacing: -0.02em; color: #c3c7cd; margin: 16px 0 24px; }
+  h1 span { font-family: "Noto Serif", serif; font-style: italic; font-size: 0.55em; color: #fbbf24; margin-left: 16px; }
+  .lede { font-family: "Noto Serif", serif; font-style: italic; font-size: 18px; line-height: 1.6; color: #abaab1; max-width: 640px; margin: 0 0 56px; }
+  .frame { background: #131316; aspect-ratio: 960 / 640; width: 100%; }
+  .frame iframe { width: 100%; height: 100%; border: 0; display: block; }
+  .notes { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 48px; margin-top: 64px; }
+  .notes h2 { font-size: 10px; font-weight: 500; letter-spacing: 0.3em; text-transform: uppercase; color: #75757b; margin: 0 0 16px; }
+  .notes p { font-family: "Noto Serif", serif; font-size: 14px; line-height: 1.8; color: #abaab1; margin: 0; }
+  kbd { font-family: Inter, sans-serif; font-size: 11px; color: #e6e4ec; border: 1px solid rgba(71,71,77,0.6); padding: 2px 6px; }
+  .mobile-note { display: none; font-family: "Noto Serif", serif; font-style: italic; color: #ee7d77; margin-bottom: 24px; }
+  @media (max-width: 768px), (pointer: coarse) { .mobile-note { display: block; } nav { padding: 24px; } }
+</style>
+</head>
+<body>
+<div class="film-grain"></div>
+<nav>
+  <a class="brand" href="/">mehul.media</a>
+  <a class="back" href="/">&larr; Back</a>
+</nav>
+<main>
+  <span class="label">Game Design &nbsp;·&nbsp; Fall 2022</span>
+  <h1>Inferior Towing <span>01</span></h1>
+  <p class="lede">A top-down, 2D pixel-art game built in Unity for DIG2632: Mobile Game Development. Take to the streets and defeat the evil towing company.</p>
+
+  <p class="mobile-note">This game needs a keyboard. Try it on a desktop or laptop.</p>
+  <div class="frame">
+    <iframe src="/games/inferior-towing/play/index.html" title="Inferior Towing" allow="fullscreen; autoplay" allowfullscreen loading="lazy"></iframe>
+  </div>
+
+  <div class="notes">
+    <div>
+      <h2>Controls</h2>
+      <p>Click the game first.<br/>
+      Drive: <kbd>W</kbd><kbd>A</kbd><kbd>S</kbd><kbd>D</kbd> or arrow keys<br/>
+      Action: <kbd>Space</kbd><br/>
+      Switch weapon: <kbd>1</kbd> / <kbd>2</kbd></p>
+    </div>
+    <div>
+      <h2>Built With</h2>
+      <p>Unity 2021.3, C#, tilemaps, and pixel art. Exported to WebGL so it plays in the browser.</p>
+    </div>
+  </div>
+</main>
+</body>
+</html>
